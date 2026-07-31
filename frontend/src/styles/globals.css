@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #0D0500;
+    color: #F5EDD8;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    opacity: 0.03;
+    background-image:
+      repeating-linear-gradient(
+        45deg,
+        #E8A000 0px,
+        #E8A000 2px,
+        transparent 2px,
+        transparent 20px
+      ),
+      repeating-linear-gradient(
+        -45deg,
+        #D52B1E 0px,
+        #D52B1E 2px,
+        transparent 2px,
+        transparent 20px
+      );
+    pointer-events: none;
+  }
+}
+
+::-webkit-scrollbar       { width: 8px; }
+::-webkit-scrollbar-track { background: #180800; }
+::-webkit-scrollbar-thumb { background: #E8A000; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #F5C842; }
+
+.glass-panel {
+  background: rgba(24, 8, 0, 0.80);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(232, 160, 0, 0.12);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #F5C842 0%, #E8A000 45%, #D52B1E 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.tricolor-gradient-text {
+  background: linear-gradient(90deg, #D52B1E 0%, #F9C900 50%, #007A33 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-border-glow {
+  box-shadow: 0 0 30px -5px rgba(232, 160, 0, 0.25);
+}
+
+.andean-divider {
+  height: 3px;
+  background: linear-gradient(90deg,
+    #D52B1E 0%, #D52B1E 33%,
+    #F9C900 33%, #F9C900 66%,
+    #007A33 66%, #007A33 100%
+  );
+  border-radius: 2px;
+}
+
+.wiphala-accent {
+  background: linear-gradient(135deg,
+    #D52B1E 0%,
+    #E8650A 14.28%,
+    #F9C900 28.56%,
+    #007A33 42.84%,
+    #003DA5 57.12%,
+    #6A0DAD 71.4%,
+    #D52B1E 85.68%
+  );
+}
+
+.card-andean {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card-andean:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px -10px rgba(232, 160, 0, 0.15);
+}

@@ -1,0 +1,41 @@
+# Copias de seguridad locales
+backup_before_cleanup/
+
+# C# / .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+.vscode/
+
+# Node.js
+node_modules/
+dist/
+dist-ssr/
+*.local
+.env
+.env.*.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+ENV/
+
+# Base de datos local/Docker
+db/data/
+db/log/
+db/secrets/
+
+# IDEs
+.idea/
+.project
+.classpath
+.settings/
